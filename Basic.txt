@@ -1,0 +1,57 @@
+📌 Problem Statement
+
+In the digital era, a vast amount of information is available in the form of documents such as PDFs and Word files. Reading and understanding lengthy documents is time-consuming and challenging, especially for students and professionals. Additionally, language barriers and accessibility issues make it difficult for many users to comprehend the content effectively.
+
+There is a need for an intelligent system that can:
+
+Automatically summarize large documents,
+
+Translate the summarized content into regional languages,
+
+Provide audio output for better accessibility.
+
+Existing solutions are either complex, expensive, or lack support for regional languages and audio assistance.
+
+💡 Proposed Solution
+
+To address this problem, an AI-Based Document Summarisation, Translation, and Audio System is developed.
+
+The proposed system allows users to upload PDF or DOCX documents and performs the following operations:
+
+Text Extraction – Extracts text from uploaded documents.
+
+Automatic Summarisation – Uses transformer-based Natural Language Processing (NLP) models to generate a concise English summary.
+
+Language Translation – Translates the English summary into Tamil and Malayalam.
+
+Audio Generation – Converts summaries in all languages into speech for improved accessibility.
+
+User-Friendly Interface – Provides an interactive web interface using Streamlit.
+
+This solution reduces reading time, overcomes language barriers, and improves accessibility for visually impaired users or users who prefer audio-based learning.
+
+🎯 Advantages of the Proposed System
+
+Saves time by summarizing large documents
+
+Supports regional languages (Tamil & Malayalam)
+
+Provides audio output for better accessibility
+
+Simple and user-friendly interface
+
+Cost-effective and easy to deploy
+
+🧠 Technologies Used
+
+Python
+
+Streamlit – Web Interface
+
+Transformers (NLP) – Text Summarisation
+
+Deep Translator – Language Translation
+
+gTTS (Text-to-Speech) – Audio Generation
+
+PyPDF2 & python-docx – Document Parsing
