@@ -1,0 +1,8 @@
+streamlit
+transformers
+torch
+sentencepiece
+PyPDF2
+python-docx
+deep-translator
+gTTs
